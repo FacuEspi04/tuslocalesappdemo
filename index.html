@@ -2493,8 +2493,8 @@ function vReportes() {
 }
 
 /* ════════════════ Login ════════════════ */
-/* Marca TusLocales (ui/TusLocalesLogo.tsx): un local con toldo a rayas verde / blanco hueso / ámbar */
-const tlLogo = (size = 48) => `<svg width="${size}" height="${size}" viewBox="0 0 48 48" role="img" aria-label="TusLocales"><defs><clipPath id="tl-toldo"><path d="M8.5 22.5 11.5 12.5 H36.5 L39.5 22.5 Z"/></clipPath></defs><rect width="48" height="48" rx="13" fill="#0b1220"/><g clip-path="url(#tl-toldo)"><rect x="8" y="12" width="11" height="11" fill="#19b36b"/><rect x="19" y="12" width="10" height="11" fill="#faf8f3"/><rect x="29" y="12" width="11" height="11" fill="#f5a524"/></g><path d="M13 25.5 H35 V38.5 H13 Z" fill="none" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round"/><path d="M20.5 38.5 V30.5 H27.5 V38.5" fill="none" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round"/></svg>`;
+/* Marca TusLocales (ui/TusLocalesLogo.tsx): un local con toldo a rayas verde y blanco, y la puerta ámbar */
+const tlLogo = (size = 48) => `<svg width="${size}" height="${size}" viewBox="0 0 1080 1080" role="img" aria-label="TusLocales"><rect width="1080" height="1080" rx="240" fill="#1f273a"/><path d="M300 290 H420 V440 A60 60 0 0 1 300 440 Z" fill="#06996b"/><path d="M420 290 H540 V440 A60 60 0 0 1 420 440 Z" fill="#f8f9fb"/><path d="M540 290 H660 V440 A60 60 0 0 1 540 440 Z" fill="#06996b"/><path d="M660 290 H780 V440 A60 60 0 0 1 660 440 Z" fill="#f8f9fb"/><rect x="330" y="520" width="420" height="250" rx="16" fill="#474f5e"/><rect x="480" y="520" width="120" height="250" rx="12" fill="#f4b940"/></svg>`;
 const tlWordmark = (size = 22) => `<span class="leading-none tracking-tight tl-night" style="font-size:${size}px"><span class="font-normal text-slate-500">Tus</span><span class="font-semibold">Locales</span></span>`;
 function vLogin() {
   const campo = 'tl-input w-full font-medium bg-white border border-slate-300 rounded-xl pl-11 pr-4 py-3 text-base tl-night placeholder:text-slate-400 transition-colors';
